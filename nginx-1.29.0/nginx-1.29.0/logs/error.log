@@ -1,0 +1,1 @@
+2025/07/17 14:34:24 [error] 18064#9464: *1 CreateFile() "C:\Users\Arnab Seal\Desktop\House Price pred\nginx-1.29.0\nginx-1.29.0/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost", referrer: "http://localhost/"
